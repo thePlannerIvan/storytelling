@@ -12,7 +12,7 @@
 
 大模型默认是一台“全知上帝视角的说明文机器”：第一段就把结论剧透干净，后面再用“第一、此外、与此同时、值得注意的是”把事按分类摆平。读者扫两眼就关掉了，因为**前面没有任何未知，后面也就没有任何期待**。
 
-**Storytelling** 不教 AI 堆砌华丽形容词，而是用 5 个叙事杠杆把静态说明变成让人想追问下去的认知推进：
+**Storytelling** 不教 AI 堆砌华丽形容词，而是用 5 个叙事杠杆把静态说明变成让人想追问下去的叙事推进：
 
 ```text
 平铺直叙的底稿 / 演讲稿 / 案例素材
@@ -49,7 +49,7 @@
 请帮我安装 storytelling Skill：使用 npx skills add 安装 https://github.com/thePlannerIvan/storytelling。
 ```
 
-或自己手动在终端运行（纯认知规范 Skill，**零脚本与第三方依赖**，开箱即用）：
+或自己手动在终端运行（纯文本叙事规范，**零脚本与第三方依赖**，开箱即用）：
 
 ```bash
 npx skills add https://github.com/thePlannerIvan/storytelling --skill storytelling -y
@@ -77,7 +77,7 @@ npx skills add https://github.com/thePlannerIvan/storytelling --skill storytelli
 2. **因果咬合（Therefore / But）**：用因果顺接或反折打断取代平行并列；
 3. **信息盲区与诱饵（The Bait）**：延后关键拼图揭晓，维持读者追问；
 4. **赌注（Stakes · 慎用）**：点出真实的窗口期成本或不可逆代价；
-5. **顿悟反思（Reflection）**：在破局高潮处完成心智升级。
+5. **顿悟反思（Reflection）**：在破局高潮处点透背后的规律。
 
 *(边界：不需要叙事拉力的纯操作说明或三秒数据快报，应主动保持克制、不强加戏。)*
 
@@ -89,7 +89,7 @@ storytelling/
 └── agents/openai.yaml         # 界面与调度元数据
 ```
 
-*(纯认知规范型 Skill，无本地运行脚本与外部测试依赖。)*
+*(纯文本规范 Skill，无本地运行脚本与外部测试依赖。)*
 
 </details>
 
