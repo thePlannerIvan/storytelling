@@ -8,6 +8,16 @@
 
 ---
 
+<p align="center">
+  <a href="https://demyth.info/skills/#storytelling" title="在 Planner's Desk 展厅查看完整说明与安装">
+    <img src="https://demyth.info/skills/media/storytelling-preview-v1.webp" alt="Storytelling 产品交互演示：把平铺事实，拉出叙事张力" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <em>把平铺事实，拉出叙事张力：鸿沟建立 · 因果咬合 · 悬念推进 · <a href="https://demyth.info/skills/#storytelling">在 Planner's Desk 展厅查看完整说明与安装 ↗</a></em>
+</p>
+
 ## 一句话看懂：它帮你做什么
 
 大模型默认是一台“全知上帝视角的说明文机器”：第一段就把结论剧透干净，后面再用“第一、此外、与此同时、值得注意的是”把事按分类摆平。读者扫两眼就关掉了，因为**前面没有任何未知，后面也就没有任何期待**。
