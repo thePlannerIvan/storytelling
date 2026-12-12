@@ -114,7 +114,7 @@ storytelling/
 ## 相关项目
 
 - [Slide Copy](https://github.com/thePlannerIvan/slide-copy) —— 商业幻灯片原生标题链与页面文案规范
-- [Planners Proposal](https://github.com/thePlannerIvan/planners-proposal) —— 商业提案策略共创与 Storyline 工作台
+- [Planners Proposal](https://github.com/thePlannerIvan/planners-proposal) —— 商业提案主线（Storyline）共创与审阅协议
 - [Editor](https://github.com/thePlannerIvan/editor) —— 中文文章三层校对与风格记忆 Skill
 
 ## English Summary
